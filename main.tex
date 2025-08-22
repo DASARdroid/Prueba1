@@ -1,0 +1,91 @@
+\documentclass[12pt, letterpaper]{article}
+\usepackage{graphicx} % Required for inserting images
+\graphicspath{{imagenes/}}
+
+\title{Prueba1}
+\author{Juan Carlos Acosta Fernádez\thanks{UNAM}}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\section{Preeliminar}
+\textbf{Texto en negritas}
+\textit{Texto en itálica}
+\underline{Texto subrayado}
+
+Probando \emph{enfatizar} en un texto
+
+\section{Introduction \LaTeX}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.5\linewidth]{gatito.jpeg}
+    \caption{Este es un \emph{gatito}}
+    \label{fig:gatito}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.5\linewidth]{perrito.png}
+    \caption{Este es un \emph{perrito}}
+    \label{fig:perrito}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.5\textwidth]{patito}
+    \caption{Este es un \emph{patito}}
+    \label{fig:patito}
+\end{figure}
+ 
+Como se ve en la figura \ref{fig:patito}, hay un patito, este está en la página \pageref{fig:patito}.
+
+\begin{itemize}
+  \item Gatito.
+  \item Perrito.
+  \item Patito.
+\end{itemize}
+
+\begin{enumerate}
+  \item Gatito.
+  \item Perrito.
+  \item Patito.
+\end{enumerate}
+
+Ejemplo de una expresión matemática: $(F=ma)^2$
+
+Ejemplo de una expresión matemática: \[A=\pi r^2\]
+
+Expresiones más complejas: \[ T^{i_1 i_2 \dots i_p}_{j_1 j_2 \dots j_q} = T(x^{i_1},\dots,x^{i_p},e_{j_1},\dots,e_{j_q}) \]
+\[ \int_0^1 \frac{dx}{e^x} =  \frac{e-1}{e} \]
+
+\begin{table}
+    \centering
+    \begin{tabular}{ccc}
+    \hline
+         1&  2& 3\\
+         4&  5& 6\\
+         7&  8& 9\\
+    \hline
+    \end{tabular}
+    \caption{Tabla ejemplo}
+    \label{tab:tablaejemplo}
+\end{table}
+
+La tabla \ref{tab:tablaejemplo} muestra un ejemplo de tabla
+
+\begin{center}
+\begin{tabular}{|l|c|r|}
+ cell1 & cell2 & cell3 \\ [1ex]
+ cell4 & cell5 & cell6 \\  
+ cell7 & cell8 & cell9    
+\end{tabular}
+\end{center}
+
+\section{Sección 2}
+\subsection{Subsección 2.1}
+\section{Sección 3}
+
+\end{document}
